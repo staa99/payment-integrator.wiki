@@ -1,2 +1,2 @@
-# Welcome to the `payment-integrator` Wiki.
+# Welcome to the payment-integrator Wiki.
 ### Here you find the documentation and stories.
